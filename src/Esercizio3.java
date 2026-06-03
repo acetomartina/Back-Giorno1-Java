@@ -4,10 +4,10 @@ public class Esercizio3 {
         double risultato = perimetroRettangolo(10.5, 12.5);
         System.out.println(risultato);
 
-        int numeroPariODispari = pariDispari(5);
+        int numeroPariODispari = pariDispari(4);
         System.out.println(numeroPariODispari);
 
-        double areaTriangolo = perimetroTriangolo(3, 4, 5);
+        double areaTriangolo = perimetroTriangolo(3.5, 4.5, 5.5);
         System.out.println(areaTriangolo);
 
     }
@@ -28,7 +28,7 @@ public class Esercizio3 {
 
     public static double perimetroTriangolo(double lato1, double lato2, double lato3) {
         double s = (lato1 + lato2 + lato3) / 2;
-
+        System.out.println("L'area del triangolo è:");
         return Math.sqrt(s * (s - lato1) * (s - lato2) * (s - lato3));
     }
 
